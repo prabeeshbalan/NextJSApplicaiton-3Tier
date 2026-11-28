@@ -14,7 +14,7 @@ app.use(cors());
 const db = mysql.createConnection({
   host: process.env.DB_HOST || 'db',
   user: 'root',  // Change to your MySQL user
-  password: 'Qwerty1914!',  // Add your MySQL password here
+  password: 'Dummy_Password',  // Add your MySQL password here
   database: 'app_db'
 });
 
