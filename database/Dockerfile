@@ -2,10 +2,10 @@
 FROM mysql:8.0
 
 # Set environment variables for MySQL
-ENV MYSQL_ROOT_PASSWORD=Qwerty1914!
+ENV MYSQL_ROOT_PASSWORD=Dummy_Password
 ENV MYSQL_DATABASE=app_database
 ENV MYSQL_USER=root
-ENV MYSQL_PASSWORD=Qwerty1914!
+ENV MYSQL_PASSWORD=Dummy_Password
 
 # Copy initialization scripts to the Docker entrypoint directory
 COPY init.sql /docker-entrypoint-initdb.d/
